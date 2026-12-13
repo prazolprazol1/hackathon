@@ -58,11 +58,34 @@ By improving communication and collection schedules, Inducerz aims to support cl
 
 ##   Project Goals
 
-- Reduce problems caused by unscheduled garbage collection.
-- Improve waste collection coordination.
-- Encourage responsible waste disposal.
-- Reduce plastic pollution.
-- Contribute to a cleaner and healthier Nepal.
+Our proposed system connects residents, waste collection services, and proper waste disposal practices.
+
+**1. Smart Waste Monitoring**
+
+Waste bins are monitored to keep track of their status. This helps identify bins that need collection and reduces the chances of overflowing garbage.
+
+**2. Waste Segregation**
+
+People are encouraged to separate their waste into three types:
+Organic waste (food scraps, vegetable peels, etc.).
+Recyclable waste (plastic, paper, glass, etc.).
+General waste (materials that cannot easily be recycled or composted).
+
+**3. Scheduled Garbage Collection**
+
+The system organizes collection schedules so that waste can be collected more systematically instead of being left unattended for long periods.
+
+**4. Instant Notifications and Updates**
+
+Residents receive notifications about garbage collection schedules, helping them know when and how to dispose of their waste.
+
+**5. Organic Waste to Compost**
+
+Organic waste can be sent to composting facilities instead of being dumped in landfills. This helps reduce the amount of organic waste decomposing in oxygen-poor landfill conditions, where methane is produced.
+
+**6. Recycling and Resource Recovery**
+
+Separated recyclable materials can be sent to recycling facilities, reducing the amount of waste that ends up in dumping sites and allowing useful materials to be reused.
 
 ##   Future Scope
 
