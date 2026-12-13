@@ -10,3 +10,4 @@
 - Administrator features: overview stats, report management, schedule management, dustbin management, announcements. Shared Modal + useLocalities.
 - Stage 6: `waste-assistant` Edge Function (Gemini, structured JSON output, auth + input validation) and CHAKACHAK AI page.
 - Fix: AI assistant timed out (thinking model >25s). Now uses gemini-flash-lite-latest with fallback, 45s timeout, clearer error logging.
+- Hosting: Vercel deployment cancelled by user; demo runs on localhost.

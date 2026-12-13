@@ -1,6 +1,6 @@
 # Project status
 
-**Current stage:** Stage 8 — code pushed to GitHub main; waiting for user's Vercel login. Next: deploy via `npx vercel` CLI (not GitHub import: repo owned by teammate).
+**Current stage:** Complete for demo. Vercel hosting cancelled by user (2026-12-13) — app is presented on localhost (`npm run dev`). Code is on GitHub main.
 
 ## Completed
 - Stage 1: Vite/React/Tailwind foundation, landing page, routing, responsive dashboard shell.
@@ -30,3 +30,7 @@ Promote admin: `update public.profiles set role='admin' where id=(select id from
 
 ## Missing credentials / manual actions
 
+
+## Demo day (localhost)
+Needs internet (Supabase, map tiles, Gemini). `cd ~/Desktop/cleanloop && npm run dev` → http://localhost:5173.
+Use two windows (normal = admin, private = citizen). Order: citizen report → admin status+note → citizen live update + notification → admin schedule/dustbin/announcement → citizen sees them → AI assistant.
