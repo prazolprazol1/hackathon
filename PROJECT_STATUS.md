@@ -1,6 +1,6 @@
 # Project status
 
-**Current stage:** Stage 5 — admin pages built; waiting for user's end-to-end browser test. Next: Stage 6 Gemini.
+**Current stage:** Stage 6 — Edge Function deployed; waiting for user's browser test of real Gemini answers. Next: Stage 7/8.
 
 ## Completed
 - Stage 1: Vite/React/Tailwind foundation, landing page, routing, responsive dashboard shell.
@@ -11,6 +11,8 @@
 - Stage 4 (code): citizen Overview, Report Issue (photo upload to private bucket, geolocation, ref number), My Reports (realtime), Schedules (own locality via RLS), Dustbin Locator (Leaflet CircleMarkers, sample-data label, list + locality filter), Notifications (mark read / all, realtime), unread badge in sidebar. Queries validated against live API.
 - Stage 4 verified in browser by user (report CHK-2026-00001 submitted).
 - Stage 5 (code): admin Overview (live counts), Manage Reports (search + filters, detail modal with signed photo URL, OSM link, status + note → trigger notifies citizen, realtime list), Schedules (publish/edit/cancel, upcoming/past), Dustbins (CRUD, click-map to pick coords, sample flag), Announcements (publish to all/one locality, delete cascades notifications).
+- Stage 5 verified by user: full report → status → notification, schedule, dustbin, announcement flow works.
+- Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-latest`). Citizen page /app/assistant.
 
 ## Incomplete
 - Stage 5 admin pages · Stage 6 Gemini · Stage 7 E2E test · Stage 8 Vercel.
@@ -27,4 +29,4 @@ Promote admin: `update public.profiles set role='admin' where id=(select id from
 - Admin: the user's own account (promoted 2026-12-13). Citizen demo account: created by user (separate email).
 
 ## Missing credentials / manual actions
-- GitHub repository URL. · Gemini API key (Stage 6, Supabase secret `GEMINI_API_KEY`).
+- GitHub repository URL. 
