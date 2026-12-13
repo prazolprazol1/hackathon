@@ -53,7 +53,7 @@ By improving communication and collection schedules, Chakachak aims to support c
 
 - **Claude AI:** AI-assisted development and problem-solving.
 - **Google AI Studio:** AI development and experimentation.
--**Javascript**
+- **Javascript**
 -**
 
 ##   Project Goals
