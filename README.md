@@ -1,4 +1,4 @@
-# hackathon
+# Hackathon
 
 #  CHAKACHAK – Smart Waste Management System
 
@@ -48,9 +48,27 @@ By improving communication and collection schedules, Chakachak aims to support c
 3. Scheduled messages are sent to users.
 4. Users receive information about garbage collection.
 5. The system helps improve coordination between waste collection services and communities.
+  
+ ## Chakachak AI
+Chakachak AI is the AI-powered assistance concept behind our waste management platform.
+
+We want to make waste-management information easier for everyone to understand and access. Instead of having to search for disposal instructions, users could get helpful guidance through an AI assistant.
+
+Some of the capabilities we aim to introduce include:
+
+**Smart Waste Guidance:** Provides suggestions on how different types of waste can be disposed of.
+
+**Waste Segregation Assistance:** Helps users understand whether waste belongs in organic, recyclable, or general waste categories.
+
+**Recycling Suggestions:** Recommends ways to reuse or recycle common household materials.
+
+**Composting Guidance:** Provides information about turning kitchen scraps and other organic waste into compost.
+
+**Environmental Awareness:** Answers general questions about plastic pollution, waste management, and sustainable habits.
+
+**Collection Information:** Helps users access information about waste collection schedules and related services. 
 
 ##   Technologies and Tools Used
-
 - **Claude AI:** AI-assisted development and problem-solving.
 - **Gemini:** AI development and experimentation.-
 - **Languages:** Javasript,HTML,CSS,JSON,SQL
