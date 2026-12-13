@@ -53,7 +53,7 @@ By improving communication and collection schedules, Chakachak aims to support c
 
 - **Claude AI:** AI-assisted development and problem-solving.
 - **Gemini:** AI development and experimentation.
-- **Compiler:**Javasript,HTML,CSS,JSON,SQL
+- **Languages:**Javasript,HTML,CSS,JSON,SQL
   
 
 ##   Project Goals
