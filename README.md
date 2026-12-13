@@ -98,7 +98,6 @@ We plan to improve Chakachak by introducing:
 - Data analytics to optimize collection routes.
 - Integration with local municipalities.
 
-*These are proposed future improvements, not necessarily implemented features.*
 
 ## Expected Impact
 
