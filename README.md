@@ -27,7 +27,7 @@ Traditional waste management systems often lack proper scheduling and real-time 
 
 ##  Our Solution
 
-**Inducerz** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
+**CHAKACHAK** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
 
 Our system aims to make waste management more organized by tracking waste bins and sending scheduled notifications to users about garbage collection.
 
@@ -53,8 +53,8 @@ By improving communication and collection schedules, Inducerz aims to support cl
 
 - **Claude AI:** AI-assisted development and problem-solving.
 - **Google AI Studio:** AI development and experimentation.
-
-*Add your actual programming languages, frameworks, database, APIs, and deployment platform here.*
+-**Javascript**
+-**
 
 ##   Project Goals
 
@@ -89,7 +89,7 @@ Separated recyclable materials can be sent to recycling facilities, reducing the
 
 ##   Future Scope
 
-We plan to improve Inducerz by introducing:
+We plan to improve CHAKACHAK by introducing:
 
 - Real-time waste bin status monitoring.
 - GPS-based waste collection tracking.
@@ -102,12 +102,12 @@ We plan to improve Inducerz by introducing:
 
 ## Expected Impact
 
-Inducerz aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
+CHAKACHAK aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
 
 
 ##  Conclusion
 
-Working on Inducerz has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
+Working on CHAKACHAK has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
 
 We know that solving waste management challenges takes more than just an application. It also needs public awareness, cooperation, and proper planning. However, we believe Inducerz can be a useful step towards making garbage collection more organized and convenient.
 
@@ -132,7 +132,7 @@ https://www.undp.org/nepal/projects/plastics-circularity-project
 
 **Team Name:** Inducerz
 
-**Project:** Smart Waste Management System
+**Project:** Smart Waste Management System-CHAKACHAK
 
 **Built for:** Hackathon
 
