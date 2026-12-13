@@ -52,8 +52,8 @@ By improving communication and collection schedules, Chakachak aims to support c
 ##   Technologies and Tools Used
 
 - **Claude AI:** AI-assisted development and problem-solving.
-- **Gemini:** AI development and experimentation.
-- **Languages:**Javasript,HTML,CSS,JSON,SQL
+- **Gemini:** AI development and experimentation.-
+- **Languages:** Javasript,HTML,CSS,JSON,SQL
   
 
 ##   Project Goals
