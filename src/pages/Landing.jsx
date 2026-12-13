@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom'
 import { MapPin, CalendarDays, MessageSquareWarning, Sparkles, ArrowRight, ShieldCheck } from 'lucide-react'
 import Logo from '../components/Logo'
+import { useAuth } from '../context/AuthContext'
+import { homeFor } from '../components/ProtectedRoute'
 
 const features = [
   { icon: MapPin, title: 'Find dustbins', text: 'See public dustbin locations and their status on an interactive map.' },
@@ -16,14 +18,22 @@ const steps = [
 ]
 
 export default function Landing() {
+  const { session, profile } = useAuth()
+  const signedIn = session && profile
   return (
     <div className="min-h-screen bg-white">
       <header className="border-b border-gray-100">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4 sm:px-6">
           <Logo />
           <div className="flex items-center gap-2">
-            <Link to="/login" className="btn-secondary">Log in</Link>
-            <Link to="/register" className="btn-primary hidden sm:inline-flex">Register</Link>
+            {signedIn ? (
+              <Link to={homeFor(profile)} className="btn-primary">Open dashboard</Link>
+            ) : (
+              <>
+                <Link to="/login" className="btn-secondary">Log in</Link>
+                <Link to="/register" className="btn-primary hidden sm:inline-flex">Register</Link>
+              </>
+            )}
           </div>
         </div>
       </header>
@@ -41,8 +51,14 @@ export default function Landing() {
             schedules, report waste problems and follow their progress — all in one place.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/register" className="btn-primary px-5 py-2.5">Get started <ArrowRight size={16} /></Link>
-            <Link to="/login" className="btn-secondary px-5 py-2.5">I already have an account</Link>
+            {signedIn ? (
+              <Link to={homeFor(profile)} className="btn-primary px-5 py-2.5">Go to my dashboard <ArrowRight size={16} /></Link>
+            ) : (
+              <>
+                <Link to="/register" className="btn-primary px-5 py-2.5">Get started <ArrowRight size={16} /></Link>
+                <Link to="/login" className="btn-secondary px-5 py-2.5">I already have an account</Link>
+              </>
+            )}
           </div>
         </div>
       </section>

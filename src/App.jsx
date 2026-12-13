@@ -1,4 +1,4 @@
-import { Routes, Route } from 'react-router-dom'
+import { Routes, Route, useNavigate } from 'react-router-dom'
 import {
   LayoutDashboard, MapPin, CalendarDays, MessageSquareWarning, FileText, Bell, Sparkles, Trash2, Megaphone,
 } from 'lucide-react'
@@ -6,6 +6,10 @@ import DashboardLayout from './components/DashboardLayout'
 import Placeholder from './components/Placeholder'
 import Landing from './pages/Landing'
 import NotFound from './pages/NotFound'
+import Login from './pages/auth/Login'
+import Register from './pages/auth/Register'
+import ProtectedRoute from './components/ProtectedRoute'
+import { useAuth } from './context/AuthContext'
 
 const citizenNav = [
   { to: '/app', label: 'Overview', icon: LayoutDashboard, end: true },
@@ -25,14 +29,26 @@ const adminNav = [
   { to: '/admin/announcements', label: 'Announcements', icon: Megaphone },
 ]
 
+function Shell({ role, nav, title, homePath }) {
+  const { profile, signOut } = useAuth()
+  const navigate = useNavigate()
+  const logout = async () => { await signOut(); navigate('/login', { replace: true }) }
+  return (
+    <ProtectedRoute role={role}>
+      <DashboardLayout nav={nav} title={title} homePath={homePath} onLogout={logout}
+        userLabel={profile ? `${profile.full_name || profile.email}${profile.locality_name ? ' · ' + profile.locality_name : ''}` : ''} />
+    </ProtectedRoute>
+  )
+}
+
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Landing />} />
-      <Route path="/login" element={<Placeholder title="Log in" stage={3} />} />
-      <Route path="/register" element={<Placeholder title="Register" stage={3} />} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/register" element={<Register />} />
 
-      <Route path="/app" element={<DashboardLayout nav={citizenNav} title="Citizen" homePath="/app" onLogout={() => {}} />}>
+      <Route path="/app" element={<Shell role="citizen" nav={citizenNav} title="Citizen" homePath="/app" />}>
         <Route index element={<Placeholder title="Overview" stage={4} />} />
         <Route path="map" element={<Placeholder title="Dustbin Locator" stage={4} />} />
         <Route path="schedules" element={<Placeholder title="Collection Schedules" stage={4} />} />
@@ -42,7 +58,7 @@ export default function App() {
         <Route path="assistant" element={<Placeholder title="CHAKACHAK AI" stage={6} />} />
       </Route>
 
-      <Route path="/admin" element={<DashboardLayout nav={adminNav} title="Administrator" homePath="/admin" onLogout={() => {}} />}>
+      <Route path="/admin" element={<Shell role="admin" nav={adminNav} title="Administrator" homePath="/admin" />}>
         <Route index element={<Placeholder title="Overview" stage={5} />} />
         <Route path="reports" element={<Placeholder title="Manage Reports" stage={5} />} />
         <Route path="schedules" element={<Placeholder title="Collection Schedules" stage={5} />} />
