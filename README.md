@@ -113,4 +113,4 @@ https://www.undp.org/nepal/projects/plastics-circularity-project
 
 **Built for:** Hackathon
 
-**Location:** trinity international college,kathmandu,Nepal 
+**Location:** Trinity International College,Kathmandu,Nepal 
