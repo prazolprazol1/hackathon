@@ -13,6 +13,7 @@
 - Stage 5 (code): admin Overview (live counts), Manage Reports (search + filters, detail modal with signed photo URL, OSM link, status + note → trigger notifies citizen, realtime list), Schedules (publish/edit/cancel, upcoming/past), Dustbins (CRUD, click-map to pick coords, sample flag), Announcements (publish to all/one locality, delete cascades notifications).
 - Stage 5 verified by user: full report → status → notification, schedule, dustbin, announcement flow works.
 - Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-lite-latest`, falls back to `gemini-flash-latest` on 404). Logs: `npx supabase logs --remote --service functions --since 1h --output-format text`. Citizen page /app/assistant. Verified working by user in browser.
+- Landing page redesigned (Apple HIG / Liquid Glass style: glass nav only, system font, #1D1D1F/#6E6E73/#F5F5F7, emerald-700 accents). Copy kept truthful — no CV triage / route dispatch / CO2e claims, which the app does not do. Live stats via `public_stats()` RPC (aggregate counts only). Dev-only one-click demo login (`src/lib/demo.js`, `VITE_DEMO_*` in .env.local, stripped from production builds).
 
 ## Incomplete
 - Stage 5 admin pages · Stage 6 Gemini · Stage 7 E2E test · Stage 8 Vercel.
@@ -34,3 +35,5 @@ Promote admin: `update public.profiles set role='admin' where id=(select id from
 ## Demo day (localhost)
 Needs internet (Supabase, map tiles, Gemini). `cd ~/Desktop/cleanloop && npm run dev` → http://localhost:5173.
 Use two windows (normal = admin, private = citizen). Order: citizen report → admin status+note → citizen live update + notification → admin schedule/dustbin/announcement → citizen sees them → AI assistant.
+
+- Pending: migration `20261213120000_public_stats.sql` not yet pushed (needs user approval). Until then the landing stats show '—'.

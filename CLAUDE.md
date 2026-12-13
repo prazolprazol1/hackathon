@@ -11,6 +11,7 @@ Versions are pinned to work on the local Node 19 — don't upgrade to Vite 6+/Ta
 ## Layout
 - `src/App.jsx` — all routes + nav definitions. `/` landing, `/login`, `/register`, `/app/*` citizen, `/admin/*` admin.
 - `src/components/DashboardLayout.jsx` — shared sidebar/mobile drawer shell.
+- `src/lib/demo.js` — dev-only demo logins (VITE_DEMO_*), never in production builds.
 - `src/lib/supabase.js` — single Supabase client (null if env missing → show setup message).
 - `src/index.css` — shared classes: `btn-primary`, `btn-secondary`, `btn-danger`, `input`, `label`, `card`, `page-title`.
 - `supabase/migrations/` — SQL migrations (source of truth for schema/RLS).

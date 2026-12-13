@@ -11,3 +11,4 @@
 - Stage 6: `waste-assistant` Edge Function (Gemini, structured JSON output, auth + input validation) and CHAKACHAK AI page.
 - Fix: AI assistant timed out (thinking model >25s). Now uses gemini-flash-lite-latest with fallback, 45s timeout, clearer error logging.
 - Hosting: Vercel deployment cancelled by user; demo runs on localhost.
+- Landing page redesign (Apple HIG-inspired), public_stats() RPC migration, dev-only one-click demo logins.
