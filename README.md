@@ -27,11 +27,11 @@ Traditional waste management systems often lack proper scheduling and real-time 
 
 ##  Our Solution
 
-**CHAKACHAK** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
+**Chakachak** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
 
 Our system aims to make waste management more organized by tracking waste bins and sending scheduled notifications to users about garbage collection.
 
-By improving communication and collection schedules, Inducerz aims to support cleaner neighborhoods and more efficient waste management.
+By improving communication and collection schedules, Chakachak aims to support cleaner neighborhoods and more efficient waste management.
 
 ##   Key Features
 
@@ -89,7 +89,7 @@ Separated recyclable materials can be sent to recycling facilities, reducing the
 
 ##   Future Scope
 
-We plan to improve CHAKACHAK by introducing:
+We plan to improve Chakachak by introducing:
 
 - Real-time waste bin status monitoring.
 - GPS-based waste collection tracking.
@@ -102,14 +102,14 @@ We plan to improve CHAKACHAK by introducing:
 
 ## Expected Impact
 
-CHAKACHAK aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
+Chakachak aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
 
 
 ##  Conclusion
 
-Working on CHAKACHAK has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
+Working on Chakachak has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
 
-We know that solving waste management challenges takes more than just an application. It also needs public awareness, cooperation, and proper planning. However, we believe Inducerz can be a useful step towards making garbage collection more organized and convenient.
+We know that solving waste management challenges takes more than just an application. It also needs public awareness, cooperation, and proper planning. However, we believe Chakachak can be a useful step towards making garbage collection more organized and convenient.
 
 This project is not just about managing waste; it's about taking responsibility for the environment we live in. We hope to continue improving our idea and make it useful for communities across Nepal.
 
@@ -132,7 +132,7 @@ https://www.undp.org/nepal/projects/plastics-circularity-project
 
 **Team Name:** Inducerz
 
-**Project:** Smart Waste Management System-CHAKACHAK
+**Project:** Smart Waste Management System-Chakachak
 
 **Built for:** Hackathon
 
