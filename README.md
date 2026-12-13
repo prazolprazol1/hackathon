@@ -112,7 +112,7 @@ We know that solving waste management challenges takes more than just an applica
 
 This project is not just about managing waste; it's about taking responsibility for the environment we live in. We hope to continue improving our idea and make it useful for communities across Nepal.
 
-A cleaner Nepal starts with small actions, and ChakachaK is our contribution towards that change.
+A cleaner Nepal starts with small actions, and Chakachak is our contribution towards that change.
 
 ## References
 
