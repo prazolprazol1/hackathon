@@ -10,6 +10,13 @@ import Login from './pages/auth/Login'
 import Register from './pages/auth/Register'
 import ProtectedRoute from './components/ProtectedRoute'
 import { useAuth } from './context/AuthContext'
+import useUnreadCount from './lib/useUnreadCount'
+import CitizenOverview from './pages/citizen/Overview'
+import DustbinMap from './pages/citizen/DustbinMap'
+import Schedules from './pages/citizen/Schedules'
+import ReportIssue from './pages/citizen/ReportIssue'
+import MyReports from './pages/citizen/MyReports'
+import Notifications from './pages/citizen/Notifications'
 
 const citizenNav = [
   { to: '/app', label: 'Overview', icon: LayoutDashboard, end: true },
@@ -32,10 +39,12 @@ const adminNav = [
 function Shell({ role, nav, title, homePath }) {
   const { profile, signOut } = useAuth()
   const navigate = useNavigate()
+  const unread = useUnreadCount(profile?.id, role === 'citizen' && profile?.role === 'citizen')
+  const navWithBadges = nav.map((n) => (n.to === '/app/notifications' ? { ...n, badge: unread } : n))
   const logout = async () => { await signOut(); navigate('/login', { replace: true }) }
   return (
     <ProtectedRoute role={role}>
-      <DashboardLayout nav={nav} title={title} homePath={homePath} onLogout={logout}
+      <DashboardLayout nav={navWithBadges} title={title} homePath={homePath} onLogout={logout}
         userLabel={profile ? `${profile.full_name || profile.email}${profile.locality_name ? ' · ' + profile.locality_name : ''}` : ''} />
     </ProtectedRoute>
   )
@@ -49,12 +58,12 @@ export default function App() {
       <Route path="/register" element={<Register />} />
 
       <Route path="/app" element={<Shell role="citizen" nav={citizenNav} title="Citizen" homePath="/app" />}>
-        <Route index element={<Placeholder title="Overview" stage={4} />} />
-        <Route path="map" element={<Placeholder title="Dustbin Locator" stage={4} />} />
-        <Route path="schedules" element={<Placeholder title="Collection Schedules" stage={4} />} />
-        <Route path="report" element={<Placeholder title="Report Waste Issue" stage={4} />} />
-        <Route path="reports" element={<Placeholder title="My Reports" stage={4} />} />
-        <Route path="notifications" element={<Placeholder title="Notifications" stage={4} />} />
+        <Route index element={<CitizenOverview />} />
+        <Route path="map" element={<DustbinMap />} />
+        <Route path="schedules" element={<Schedules />} />
+        <Route path="report" element={<ReportIssue />} />
+        <Route path="reports" element={<MyReports />} />
+        <Route path="notifications" element={<Notifications />} />
         <Route path="assistant" element={<Placeholder title="CHAKACHAK AI" stage={6} />} />
       </Route>
 

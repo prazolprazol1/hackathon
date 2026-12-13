@@ -9,7 +9,7 @@ export default function DashboardLayout({ nav, title, homePath, onLogout, userLa
 
   const links = (
     <nav className="flex flex-1 flex-col gap-1">
-      {nav.map(({ to, label, icon: Icon, end }) => (
+      {nav.map(({ to, label, icon: Icon, end, badge }) => (
         <NavLink
           key={to}
           to={to}
@@ -22,7 +22,8 @@ export default function DashboardLayout({ nav, title, homePath, onLogout, userLa
           }
         >
           <Icon size={18} />
-          {label}
+          <span className="flex-1">{label}</span>
+          {badge > 0 && <span className="rounded-full bg-red-600 px-1.5 text-xs font-semibold text-white">{badge > 99 ? '99+' : badge}</span>}
         </NavLink>
       ))}
     </nav>
@@ -48,10 +49,11 @@ export default function DashboardLayout({ nav, title, homePath, onLogout, userLa
       </aside>
 
       {/* Mobile top bar */}
-      <header className="sticky top-0 z-[1000] flex items-center justify-between border-b border-gray-200 bg-white px-4 py-3 lg:hidden">
+      <header className="sticky top-0 z-[1001] flex items-center justify-between border-b border-gray-200 bg-white px-4 py-3 lg:hidden">
         <Logo to={homePath} />
-        <button onClick={() => setOpen(true)} aria-label="Open menu" className="rounded-lg p-2 text-gray-600 hover:bg-gray-100">
+        <button onClick={() => setOpen(true)} aria-label="Open menu" className="relative rounded-lg p-2 text-gray-600 hover:bg-gray-100">
           <Menu size={22} />
+          {nav.some((n) => n.badge > 0) && <span className="absolute right-1.5 top-1.5 h-2 w-2 rounded-full bg-red-600" />}
         </button>
       </header>
 
