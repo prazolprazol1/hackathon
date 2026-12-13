@@ -81,13 +81,6 @@ We plan to improve Inducerz by introducing:
 
 Inducerz aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
 
-##   Why Inducerz?
-
-We believe technology can help solve real-world environmental challenges.
-
-Inducerz combines smart monitoring and scheduled communication to address everyday waste management problems and move towards a cleaner, smarter, and more sustainable Nepal.
-
-**"Smart Waste Management, Cleaner Nepal, Better Future."**
 
 ##  Conclusion
 
@@ -103,13 +96,13 @@ A cleaner Nepal starts with small actions, and Inducerz is our contribution towa
 
 The following sources helped us understand waste management challenges, plastic pollution, and existing waste management efforts in Nepal.
 
-*United Nations Development Programme (UNDP) Nepal* – Waste Management
+**United Nations Development Programme (UNDP) Nepal** – Waste Management
 https://www.undp.org/nepal/waste-management
 
-*UNDP Nepal (2021) – Exploring the Avenues of Plastic Waste Management*
+**UNDP Nepal (2021) – Exploring the Avenues of Plastic Waste Management**
 https://www.undp.org/nepal/publications/exploring-avenues-plastic-waste-management
 
-*UNDP Nepal* – Plastics Circularity Project
+**UNDP Nepal** – Plastics Circularity Project
 https://www.undp.org/nepal/projects/plastics-circularity-project
 
 ##   Team
