@@ -1,6 +1,6 @@
 # Project status
 
-**Current stage:** Stage 6 — Edge Function deployed; waiting for user's browser test of real Gemini answers. Next: Stage 7/8.
+**Current stage:** Stage 8 — merged with team repo; waiting for user to push from Terminal. Next: Vercel deploy.
 
 ## Completed
 - Stage 1: Vite/React/Tailwind foundation, landing page, routing, responsive dashboard shell.
@@ -12,14 +12,14 @@
 - Stage 4 verified in browser by user (report CHK-2026-00001 submitted).
 - Stage 5 (code): admin Overview (live counts), Manage Reports (search + filters, detail modal with signed photo URL, OSM link, status + note → trigger notifies citizen, realtime list), Schedules (publish/edit/cancel, upcoming/past), Dustbins (CRUD, click-map to pick coords, sample flag), Announcements (publish to all/one locality, delete cascades notifications).
 - Stage 5 verified by user: full report → status → notification, schedule, dustbin, announcement flow works.
-- Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-lite-latest`, falls back to `gemini-flash-latest` on 404). Logs: `npx supabase logs --remote --service functions --since 1h --output-format text`. Citizen page /app/assistant.
+- Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-lite-latest`, falls back to `gemini-flash-latest` on 404). Logs: `npx supabase logs --remote --service functions --since 1h --output-format text`. Citizen page /app/assistant. Verified working by user in browser.
 
 ## Incomplete
 - Stage 5 admin pages · Stage 6 Gemini · Stage 7 E2E test · Stage 8 Vercel.
 
 ## Known bugs / notes
 - Node v19.3.0: browser app fine; Node scripts using supabase-js need `realtime: { transport: class {} }` (no native WebSocket). Upgrade to Node 22 LTS recommended before deploy work.
-- No GitHub remote connected yet.
+- GitHub remote `origin` = https://github.com/prazolprazol1/hackathon (team repo, owned by prazolprazol1; user is collaborator). Merged into main keeping team README + prototype zips (user decision: README unchanged). gh CLI not installed (Homebrew builds from source on macOS 12; binary download blocked) — user pushes via HTTPS + classic token in Terminal; macOS keychain stores it.
 
 ## How to run SQL on the remote DB
 `npx supabase db query --remote "<sql>"` (mutations need `--yes` and the user's approval).
@@ -29,4 +29,4 @@ Promote admin: `update public.profiles set role='admin' where id=(select id from
 - Admin: the user's own account (promoted 2026-12-13). Citizen demo account: created by user (separate email).
 
 ## Missing credentials / manual actions
-- GitHub repository URL. 
+
