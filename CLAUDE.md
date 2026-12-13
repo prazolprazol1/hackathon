@@ -23,7 +23,7 @@ Versions are pinned to work on the local Node 19 — don't upgrade to Vite 6+/Ta
 - Keep it simple: no new frameworks, no state libraries.
 
 ## Security rules
-- Only `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in frontend env. Never the service_role key, never the Gemini key.
+- Only `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in frontend env. Never the service_role key, never the Gemini key.
 - Never commit `.env.local` or secrets. Gemini key lives in Supabase secrets (`GEMINI_API_KEY`).
 - Role is set only server-side: signup trigger always makes `citizen`; admin is promoted via SQL editor. Column grants stop users editing `profiles.role`.
 - RLS enabled on all tables; role checks use `public.is_admin()` (SECURITY DEFINER, avoids recursion). Never disable RLS to fix a bug.
