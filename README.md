@@ -54,19 +54,19 @@ Chakachak AI is the AI-powered assistance concept behind our waste management pl
 
 We want to make waste-management information easier for everyone to understand and access. Instead of having to search for disposal instructions, users could get helpful guidance through an AI assistant.
 
-**Some of the capabilities we aim to introduce include:**
+-**Some of the capabilities we aim to introduce include:**
 
-**Smart Waste Guidance:** Provides suggestions on how different types of waste can be disposed of.
+-**Smart Waste Guidance:** Provides suggestions on how different types of waste can be disposed of.
 
-**Waste Segregation Assistance:** Helps users understand whether waste belongs in organic, recyclable, or general waste categories.
+-**Waste Segregation Assistance:** Helps users understand whether waste belongs in organic, recyclable, or general waste categories.
 
-**Recycling Suggestions:** Recommends ways to reuse or recycle common household materials.
+-**Recycling Suggestions:** Recommends ways to reuse or recycle common household materials.
 
-**Composting Guidance:** Provides information about turning kitchen scraps and other organic waste into compost.
+-**Composting Guidance:** Provides information about turning kitchen scraps and other organic waste into compost.
 
-**Environmental Awareness:** Answers general questions about plastic pollution, waste management, and sustainable habits.
+-**Environmental Awareness:** Answers general questions about plastic pollution, waste management, and sustainable habits.
 
-**Collection Information:** Helps users access information about waste collection schedules and related services. 
+-**Collection Information:** Helps users access information about waste collection schedules and related services. 
 
 ##   Technologies and Tools Used
 - **Claude AI:** AI-assisted development and problem-solving.
