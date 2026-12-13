@@ -3,7 +3,6 @@ import {
   LayoutDashboard, MapPin, CalendarDays, MessageSquareWarning, FileText, Bell, Sparkles, Trash2, Megaphone,
 } from 'lucide-react'
 import DashboardLayout from './components/DashboardLayout'
-import Placeholder from './components/Placeholder'
 import Landing from './pages/Landing'
 import NotFound from './pages/NotFound'
 import Login from './pages/auth/Login'
@@ -17,6 +16,7 @@ import Schedules from './pages/citizen/Schedules'
 import ReportIssue from './pages/citizen/ReportIssue'
 import MyReports from './pages/citizen/MyReports'
 import Notifications from './pages/citizen/Notifications'
+import Assistant from './pages/citizen/Assistant'
 import AdminOverview from './pages/admin/Overview'
 import ManageReports from './pages/admin/ManageReports'
 import ManageSchedules from './pages/admin/ManageSchedules'
@@ -69,7 +69,7 @@ export default function App() {
         <Route path="report" element={<ReportIssue />} />
         <Route path="reports" element={<MyReports />} />
         <Route path="notifications" element={<Notifications />} />
-        <Route path="assistant" element={<Placeholder title="CHAKACHAK AI" stage={6} />} />
+        <Route path="assistant" element={<Assistant />} />
       </Route>
 
       <Route path="/admin" element={<Shell role="admin" nav={adminNav} title="Administrator" homePath="/admin" />}>
