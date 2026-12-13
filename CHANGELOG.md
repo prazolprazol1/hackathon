@@ -9,3 +9,4 @@
 - Citizen features: overview, report submission with optional photo/coordinates, My Reports (live), schedules, dustbin map, notifications with unread badge. Shared `lib/format.js`, Badge, EmptyState, PageHeader, BinMap.
 - Administrator features: overview stats, report management, schedule management, dustbin management, announcements. Shared Modal + useLocalities.
 - Stage 6: `waste-assistant` Edge Function (Gemini, structured JSON output, auth + input validation) and CHAKACHAK AI page.
+- Fix: AI assistant timed out (thinking model >25s). Now uses gemini-flash-lite-latest with fallback, 45s timeout, clearer error logging.

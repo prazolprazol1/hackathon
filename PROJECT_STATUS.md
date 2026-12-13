@@ -12,7 +12,7 @@
 - Stage 4 verified in browser by user (report CHK-2026-00001 submitted).
 - Stage 5 (code): admin Overview (live counts), Manage Reports (search + filters, detail modal with signed photo URL, OSM link, status + note → trigger notifies citizen, realtime list), Schedules (publish/edit/cancel, upcoming/past), Dustbins (CRUD, click-map to pick coords, sample flag), Announcements (publish to all/one locality, delete cascades notifications).
 - Stage 5 verified by user: full report → status → notification, schedule, dustbin, announcement flow works.
-- Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-latest`). Citizen page /app/assistant.
+- Stage 6: `supabase/functions/waste-assistant` deployed (`npx supabase functions deploy waste-assistant --use-api --no-verify-jwt --yes`, needs user approval). Verifies user via /auth/v1/user; rejects unauthenticated (401 tested). Secret `GEMINI_API_KEY` set by user in dashboard; optional `GEMINI_MODEL` (default `gemini-flash-lite-latest`, falls back to `gemini-flash-latest` on 404). Logs: `npx supabase logs --remote --service functions --since 1h --output-format text`. Citizen page /app/assistant.
 
 ## Incomplete
 - Stage 5 admin pages · Stage 6 Gemini · Stage 7 E2E test · Stage 8 Vercel.

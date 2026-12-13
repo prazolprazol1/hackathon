@@ -48,32 +48,43 @@ Deno.serve(async (req) => {
 
   const key = Deno.env.get('GEMINI_API_KEY')
   if (!key) return json({ error: 'The AI assistant is not configured yet (missing GEMINI_API_KEY secret).' }, 503)
-  const model = Deno.env.get('GEMINI_MODEL') ?? 'gemini-flash-latest'
+  // Fast non-"thinking" model first; fall back if a model name is unavailable.
+  const models = [Deno.env.get('GEMINI_MODEL') ?? 'gemini-flash-lite-latest', 'gemini-flash-latest']
 
   // 3. Ask Gemini for a structured answer.
   try {
-    const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-      signal: AbortSignal.timeout(25000),
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM }] },
-        contents: [{ role: 'user', parts: [{ text: question }] }],
-        generationConfig: { temperature: 0.3, maxOutputTokens: 800, responseMimeType: 'application/json', responseSchema: SCHEMA },
-      }),
-    })
-    if (!res.ok) {
-      console.error('Gemini error', res.status, (await res.text()).slice(0, 500))
-      const msg = res.status === 429 ? 'The AI service is busy (rate limit reached). Please try again in a minute.'
-        : 'The AI service returned an error. Please try again later.'
-      return json({ error: msg }, 502)
+    for (const model of models) {
+      const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        signal: AbortSignal.timeout(45000),
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: SYSTEM }] },
+          contents: [{ role: 'user', parts: [{ text: question }] }],
+          generationConfig: { temperature: 0.3, maxOutputTokens: 1024, responseMimeType: 'application/json', responseSchema: SCHEMA },
+        }),
+      })
+      if (res.status === 404) { console.error('Model not found:', model); continue }
+      if (!res.ok) {
+        console.error('Gemini error', model, res.status, (await res.text()).slice(0, 500))
+        const msg = res.status === 429 ? 'The AI service is busy (rate limit reached). Please try again in a minute.'
+          : 'The AI service returned an error. Please try again later.'
+        return json({ error: msg }, 502)
+      }
+      const data = await res.json()
+      const cand = data?.candidates?.[0]
+      const text = cand?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('') ?? ''
+      try {
+        return json({ answer: JSON.parse(text), model })
+      } catch {
+        console.error('Unreadable Gemini reply', model, cand?.finishReason, data?.promptFeedback?.blockReason, text.slice(0, 300))
+        return json({ error: 'The AI could not produce an answer for that question. Try rephrasing it.' }, 502)
+      }
     }
-    const data = await res.json()
-    const text = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('') ?? ''
-    const answer = JSON.parse(text)
-    return json({ answer, model })
+    return json({ error: 'The configured AI model is unavailable. Please contact the administrator.' }, 502)
   } catch (err) {
     console.error('Assistant failure', err)
-    return json({ error: 'Could not get an answer from the AI service. Please try again.' }, 502)
+    const timedOut = (err as Error)?.name === 'TimeoutError'
+    return json({ error: timedOut ? 'The AI service took too long to respond. Please try again.' : 'Could not get an answer from the AI service. Please try again.' }, 502)
   }
 })
