@@ -13,7 +13,7 @@
 - *Prajwol Chamlagain(Presenter)*
 - *Hardik Adhikari(Researcher)*
 
-##  Problem Statement
+##  Problem
 
 Waste management is one of the growing challenges in Nepal. Many communities face problems such as:
 
