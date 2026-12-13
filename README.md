@@ -1,6 +1,6 @@
 # hackathon
 
-#  Inducerz – Smart Waste Management System
+#  CHAKACHAK – Smart Waste Management System
 
 ### Team Inducerz | Hackathon Project
 
@@ -8,10 +8,10 @@
 
 ##  Team Members
 
-- Shubin Poudel
-- Yug Bhandari
-- Prajwol Chamlagain
-- Hardik Adhikari
+- *Shubin Poudel(Leader)*
+- *Yug Bhandari(Coder)*
+- *Prajwol Chamlagain(Presenter)*
+- *Hardik Adhikari(Researcher)*
 
 ##  Problem Statement
 
