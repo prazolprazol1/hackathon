@@ -54,7 +54,7 @@ Chakachak AI is the AI-powered assistance concept behind our waste management pl
 
 We want to make waste-management information easier for everyone to understand and access. Instead of having to search for disposal instructions, users could get helpful guidance through an AI assistant.
 
-Some of the capabilities we aim to introduce include:
+**Some of the capabilities we aim to introduce include:**
 
 **Smart Waste Guidance:** Provides suggestions on how different types of waste can be disposed of.
 
