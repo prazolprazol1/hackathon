@@ -1,6 +1,6 @@
 # Project status
 
-**Current stage:** Stage 8 — merged with team repo; waiting for user to push from Terminal. Next: Vercel deploy.
+**Current stage:** Stage 8 — code pushed to GitHub main; waiting for user's Vercel login. Next: deploy via `npx vercel` CLI (not GitHub import: repo owned by teammate).
 
 ## Completed
 - Stage 1: Vite/React/Tailwind foundation, landing page, routing, responsive dashboard shell.
@@ -19,7 +19,7 @@
 
 ## Known bugs / notes
 - Node v19.3.0: browser app fine; Node scripts using supabase-js need `realtime: { transport: class {} }` (no native WebSocket). Upgrade to Node 22 LTS recommended before deploy work.
-- GitHub remote `origin` = https://github.com/prazolprazol1/hackathon (team repo, owned by prazolprazol1; user is collaborator). Merged into main keeping team README + prototype zips (user decision: README unchanged). gh CLI not installed (Homebrew builds from source on macOS 12; binary download blocked) — user pushes via HTTPS + classic token in Terminal; macOS keychain stores it.
+- GitHub remote `origin` = https://github.com/prazolprazol1/hackathon (team repo, owned by prazolprazol1; user is collaborator). Merged into main keeping team README + prototype zips (user decision: README unchanged). gh CLI not installed (Homebrew builds from source on macOS 12; binary download blocked) — user's classic token is stored in macOS keychain, so `git push` works from Claude. Teammates also upload to main (zip files) — always `git fetch` + merge before pushing.
 
 ## How to run SQL on the remote DB
 `npx supabase db query --remote "<sql>"` (mutations need `--yes` and the user's approval).
