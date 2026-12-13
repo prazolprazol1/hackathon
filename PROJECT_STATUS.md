@@ -1,6 +1,6 @@
 # Project status
 
-**Current stage:** Stage 4 — citizen pages built; waiting for user's browser test. Next: Stage 5 admin.
+**Current stage:** Stage 5 — admin pages built; waiting for user's end-to-end browser test. Next: Stage 6 Gemini.
 
 ## Completed
 - Stage 1: Vite/React/Tailwind foundation, landing page, routing, responsive dashboard shell.
@@ -9,6 +9,8 @@
 
 - Stage 3 verified in browser by user (admin + citizen login both work).
 - Stage 4 (code): citizen Overview, Report Issue (photo upload to private bucket, geolocation, ref number), My Reports (realtime), Schedules (own locality via RLS), Dustbin Locator (Leaflet CircleMarkers, sample-data label, list + locality filter), Notifications (mark read / all, realtime), unread badge in sidebar. Queries validated against live API.
+- Stage 4 verified in browser by user (report CHK-2026-00001 submitted).
+- Stage 5 (code): admin Overview (live counts), Manage Reports (search + filters, detail modal with signed photo URL, OSM link, status + note → trigger notifies citizen, realtime list), Schedules (publish/edit/cancel, upcoming/past), Dustbins (CRUD, click-map to pick coords, sample flag), Announcements (publish to all/one locality, delete cascades notifications).
 
 ## Incomplete
 - Stage 5 admin pages · Stage 6 Gemini · Stage 7 E2E test · Stage 8 Vercel.

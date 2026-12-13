@@ -7,3 +7,4 @@
 - Supabase client uses `VITE_SUPABASE_PUBLISHABLE_KEY`; Supabase CLI added as dev dependency; project linked; initial migration pushed.
 - Authentication: register (citizen only), login, logout, role-based protected routes, profile-load error state.
 - Citizen features: overview, report submission with optional photo/coordinates, My Reports (live), schedules, dustbin map, notifications with unread badge. Shared `lib/format.js`, Badge, EmptyState, PageHeader, BinMap.
+- Administrator features: overview stats, report management, schedule management, dustbin management, announcements. Shared Modal + useLocalities.

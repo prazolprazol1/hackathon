@@ -17,6 +17,11 @@ import Schedules from './pages/citizen/Schedules'
 import ReportIssue from './pages/citizen/ReportIssue'
 import MyReports from './pages/citizen/MyReports'
 import Notifications from './pages/citizen/Notifications'
+import AdminOverview from './pages/admin/Overview'
+import ManageReports from './pages/admin/ManageReports'
+import ManageSchedules from './pages/admin/ManageSchedules'
+import ManageBins from './pages/admin/ManageBins'
+import Announcements from './pages/admin/Announcements'
 
 const citizenNav = [
   { to: '/app', label: 'Overview', icon: LayoutDashboard, end: true },
@@ -68,11 +73,11 @@ export default function App() {
       </Route>
 
       <Route path="/admin" element={<Shell role="admin" nav={adminNav} title="Administrator" homePath="/admin" />}>
-        <Route index element={<Placeholder title="Overview" stage={5} />} />
-        <Route path="reports" element={<Placeholder title="Manage Reports" stage={5} />} />
-        <Route path="schedules" element={<Placeholder title="Collection Schedules" stage={5} />} />
-        <Route path="bins" element={<Placeholder title="Manage Dustbins" stage={5} />} />
-        <Route path="announcements" element={<Placeholder title="Announcements" stage={5} />} />
+        <Route index element={<AdminOverview />} />
+        <Route path="reports" element={<ManageReports />} />
+        <Route path="schedules" element={<ManageSchedules />} />
+        <Route path="bins" element={<ManageBins />} />
+        <Route path="announcements" element={<Announcements />} />
       </Route>
 
       <Route path="*" element={<NotFound />} />
