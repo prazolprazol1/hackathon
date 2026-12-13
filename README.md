@@ -1,6 +1,6 @@
-# hackathon
+# Hackathon
 
-#  Inducerz – Smart Waste Management System
+#  CHAKACHAK – Smart Waste Management System
 
 ### Team Inducerz | Hackathon Project
 
@@ -8,12 +8,12 @@
 
 ##  Team Members
 
-- Shubin Poudel
-- Yug Bhandari
-- Prajwol Chamlagain
-- Hardik Adhikari
+- *Shubin Poudel(Leader)*
+- *Yug Bhandari(Coder)*
+- *Prajwol Chamlagain(Presenter)*
+- *Hardik Adhikari(Researcher)*
 
-##  Problem Statement
+##  Problem
 
 Waste management is one of the growing challenges in Nepal. Many communities face problems such as:
 
@@ -27,11 +27,11 @@ Traditional waste management systems often lack proper scheduling and real-time 
 
 ##  Our Solution
 
-**Inducerz** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
+**Chakachak** is a smart waste management solution designed to improve waste collection and monitoring in Nepal.
 
 Our system aims to make waste management more organized by tracking waste bins and sending scheduled notifications to users about garbage collection.
 
-By improving communication and collection schedules, Inducerz aims to support cleaner neighborhoods and more efficient waste management.
+By improving communication and collection schedules, Chakachak aims to support cleaner neighborhoods and more efficient waste management.
 
 ##   Key Features
 
@@ -48,13 +48,31 @@ By improving communication and collection schedules, Inducerz aims to support cl
 3. Scheduled messages are sent to users.
 4. Users receive information about garbage collection.
 5. The system helps improve coordination between waste collection services and communities.
+  
+ ## Chakachak AI
+Chakachak AI is the AI-powered assistance concept behind our waste management platform.
+
+We want to make waste-management information easier for everyone to understand and access. Instead of having to search for disposal instructions, users could get helpful guidance through an AI assistant.
+
+-**Some of the capabilities we aim to introduce include:**
+
+-**Smart Waste Guidance:** Provides suggestions on how different types of waste can be disposed of.
+
+-**Waste Segregation Assistance:** Helps users understand whether waste belongs in organic, recyclable, or general waste categories.
+
+-**Recycling Suggestions:** Recommends ways to reuse or recycle common household materials.
+
+-**Composting Guidance:** Provides information about turning kitchen scraps and other organic waste into compost.
+
+-**Environmental Awareness:** Answers general questions about plastic pollution, waste management, and sustainable habits.
+
+-**Collection Information:** Helps users access information about waste collection schedules and related services. 
 
 ##   Technologies and Tools Used
-
 - **Claude AI:** AI-assisted development and problem-solving.
-- **Google AI Studio:** AI development and experimentation.
-
-*Add your actual programming languages, frameworks, database, APIs, and deployment platform here.*
+- **Gemini:** AI development and experimentation.-
+- **Languages:** Javasript,HTML,CSS,JSON,SQL
+  
 
 ##   Project Goals
 
@@ -89,7 +107,7 @@ Separated recyclable materials can be sent to recycling facilities, reducing the
 
 ##   Future Scope
 
-We plan to improve Inducerz by introducing:
+We plan to improve Chakachak by introducing:
 
 - Real-time waste bin status monitoring.
 - GPS-based waste collection tracking.
@@ -98,22 +116,21 @@ We plan to improve Inducerz by introducing:
 - Data analytics to optimize collection routes.
 - Integration with local municipalities.
 
-*These are proposed future improvements, not necessarily implemented features.*
 
 ## Expected Impact
 
-Inducerz aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
+Chakachak aims to create a positive environmental and social impact by making waste collection more systematic, improving communication, and encouraging communities to participate in keeping Nepal clean.
 
 
 ##  Conclusion
 
-Working on Inducerz has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
+Working on Chakachak has given us an opportunity to think about a problem that affects our everyday lives and explore how technology can help address it.
 
-We know that solving waste management challenges takes more than just an application. It also needs public awareness, cooperation, and proper planning. However, we believe Inducerz can be a useful step towards making garbage collection more organized and convenient.
+We know that solving waste management challenges takes more than just an application. It also needs public awareness, cooperation, and proper planning. However, we believe Chakachak can be a useful step towards making garbage collection more organized and convenient.
 
 This project is not just about managing waste; it's about taking responsibility for the environment we live in. We hope to continue improving our idea and make it useful for communities across Nepal.
 
-A cleaner Nepal starts with small actions, and Inducerz is our contribution towards that change.
+A cleaner Nepal starts with small actions, and Chakachak is our contribution towards that change.
 
 ## References
 
@@ -132,7 +149,7 @@ https://www.undp.org/nepal/projects/plastics-circularity-project
 
 **Team Name:** Inducerz
 
-**Project:** Smart Waste Management System
+**Project:** Smart Waste Management System-Chakachak
 
 **Built for:** Hackathon
 
