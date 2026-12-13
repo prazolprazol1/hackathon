@@ -36,4 +36,4 @@ Promote admin: `update public.profiles set role='admin' where id=(select id from
 Needs internet (Supabase, map tiles, Gemini). `cd ~/Desktop/cleanloop && npm run dev` → http://localhost:5173.
 Use two windows (normal = admin, private = citizen). Order: citizen report → admin status+note → citizen live update + notification → admin schedule/dustbin/announcement → citizen sees them → AI assistant.
 
-- Pending: migration `20261213120000_public_stats.sql` not yet pushed (needs user approval). Until then the landing stats show '—'.
+- Migration `20261213120000_public_stats.sql` applied 2026-12-13; anon gets totals only, reports table still blocked for anon.
